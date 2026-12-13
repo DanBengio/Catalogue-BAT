@@ -1,7 +1,4 @@
-Derniere sauvegarde : 2026-12-12T16:59:19.594294+00:00
-Produits : 658
+Derniere sauvegarde : 2026-12-13T16:10:25.431262+00:00
+Produits : 684
 Categories : 22
-Photos : 1166 (1 erreur(s))
-
-Erreurs de telechargement :
-  - 26000_1_vue_principale.jpg: The read operation timed out
+Photos : 1488 (0 erreur(s))
