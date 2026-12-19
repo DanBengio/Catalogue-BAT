@@ -1862,6 +1862,41 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "10e59cb9-8a90-4ddb-a1a8-be4e33768842",
+    "ref": "26-226",
+    "nom": "Organiseur de Bureau Multifonctions",
+    "description": "Organiseur pliable en simili cuir avec support de téléphone et de stylo, 80 feuilles blanches lignées, 25 notes adhésives jaunes et roses et 5 × 25 marque-pages adhésifs de couleur. Stylo fourni.",
+    "dimensions": "15 × 11,5 cm",
+    "categorie": "bureau",
+    "categorie_label": "Bureau",
+    "categorie_num": "06",
+    "photos": [
+      "MBC_26_226_1797206400000_0.webp",
+      "MBC_26_226_1797206400000_1.webp",
+      "MBC_26_226_1797206400000_2.webp",
+      "MBC_26_226_1797206400000_3.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:43.175475",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "bureau"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "113596dd-3c3e-472c-b370-3f2280bf4dee",
     "ref": "20063",
     "nom": "Stylo écologique en carton tactile",
@@ -2044,6 +2079,71 @@
       "noir"
     ],
     "couleurs_autres_100": true,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "11d88e08-c05b-4892-9eef-891436dcdb89",
+    "ref": "211112",
+    "nom": "Multi-câbles Lumineux 120 cm",
+    "description": "Câble de recharge multi-connecteurs dont le module central s'éclaire avec le logo rétroéclairé. Entrées USB-A et USB-C, sorties USB-C et Micro-USB, jusqu'à 240 W. Livré dans un étui transparent.",
+    "dimensions": "120 cm",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_211112_1797206400000_0.webp",
+      "MBC_211112_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:42.118413",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "121c783a-4a84-4a57-b2ed-66e6c132a897",
+    "ref": "25-94",
+    "nom": "Trophée Foot Cristal",
+    "description": "Trophée tout en cristal surmonté d'une chaussure et d'un ballon de football, sur double socle carré. Emballage : boîte en carton.",
+    "dimensions": "29 × 17 × 5,5 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_94_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:46.344842",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
     "emplacements": null,
     "couleurs_autres_50": false
   },
@@ -3298,6 +3398,39 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "1e9f7339-aadf-4002-bf33-dd60b49f7da8",
+    "ref": "3125",
+    "nom": "Sac Kraft 100 g/m², 31 × 25 × 12 cm",
+    "description": "Sac en papier kraft 100 g/m² de premier choix, à soufflet et poignées torsadées solides. Carton de 350 pièces.",
+    "dimensions": "31 × 25 × 12 cm",
+    "categorie": "evenements",
+    "categorie_label": "Événements, Été & Loisirs",
+    "categorie_num": "10",
+    "photos": [
+      "MBC_3125_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:44.85253",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "evenements",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "1f7750da-f262-49c2-a246-7c615bc1bf87",
     "ref": "26-12",
     "nom": "Bloc-notes Bicolore Éco avec Stylo",
@@ -3514,6 +3647,38 @@
       "hightech"
     ],
     "fournisseur": "imagia",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "218703df-ed2b-40b5-9b5c-9fe15df839d2",
+    "ref": "SB-4",
+    "nom": "Set de Bureau 4 Pièces en Simili Cuir",
+    "description": "Set de bureau en simili cuir : sous-main à double ouverture, porte-stylos, porte-cartes et support de téléphone. Sur commande.",
+    "dimensions": "",
+    "categorie": "bureau",
+    "categorie_label": "Bureau",
+    "categorie_num": "06",
+    "photos": [
+      "MBC_SB_4_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:43.483622",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "bureau"
+    ],
+    "fournisseur": "maroc_business_company",
     "univers": "goodies",
     "tailles": null,
     "couleurs": null,
@@ -4076,6 +4241,41 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "2722eb8f-ccc8-4b57-9d3d-4b483ca77f86",
+    "ref": "10-96",
+    "nom": "Pot à Stylos 4 en 1",
+    "description": "Accessoire de bureau qui réunit un pot à stylos, une lampe LED flexible, un chargeur sans fil magnétique (smartphones MagSafe, écouteurs, montres) et une horloge digitale lumineuse. Câble d'alimentation USB-C.",
+    "dimensions": "",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_10_96_1797206400000_0.webp",
+      "MBC_10_96_1797206400000_1.webp",
+      "MBC_10_96_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:41.80372",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech",
+      "bureau"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "2746c0ba-bca7-4c9d-a7b1-f48cda08fe59",
     "ref": "PF-027",
     "nom": "Sac à Dos Antivol Compact",
@@ -4096,6 +4296,47 @@
       "cartables"
     ],
     "fournisseur": "imagia",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "2764e779-4acf-4c87-94ea-efdef1e7d95e",
+    "ref": "26-451",
+    "nom": "Sac à Dos Business Premium",
+    "description": "Sac à dos en polyester 600D noir à cinq poches zippées, dont deux compartiments rembourrés pour un ordinateur portable jusqu'à 15 pouces et une tablette jusqu'à 10 pouces. Poignée, dos et bretelles rembourrés et réglables, poignée latérale, port USB externe et sangle de fixation sur valise.",
+    "dimensions": "43 × 30 × 15 cm",
+    "categorie": "cartables",
+    "categorie_label": "Cartables & Porte-documents",
+    "categorie_num": "03",
+    "photos": [
+      "MBC_26_451_1797206400000_0.webp",
+      "MBC_26_451_1797206400000_1.webp",
+      "MBC_26_451_1797206400000_2.webp",
+      "MBC_26_451_1797206400000_3.webp",
+      "MBC_26_451_1797206400000_4.webp",
+      "MBC_26_451_1797206400000_5.webp",
+      "MBC_26_451_1797206400000_6.webp",
+      "MBC_26_451_1797206400000_7.webp",
+      "MBC_26_451_1797206400000_8.webp",
+      "MBC_26_451_1797206400000_9.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:43.611168",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "cartables"
+    ],
+    "fournisseur": "maroc_business_company",
     "univers": "goodies",
     "tailles": null,
     "couleurs": null,
@@ -4834,6 +5075,38 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "303e173e-ee48-4f56-8a6e-199b1bfc14d3",
+    "ref": "670112",
+    "nom": "Casque Audio Bluetooth Radio FM",
+    "description": "Casque sans fil Bluetooth en plastique noir avec radio FM intégrée, rechargeable par USB-C. Livré avec un étui de protection en simili cuir noir et un câble de recharge.",
+    "dimensions": "22,6 × 22,6 × 5,5 cm",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_670112_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:41.948681",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "321490c0-f24e-4c4f-90e1-eb2606684328",
     "ref": "HT-006",
     "nom": "Lampe de bureau avec chargeur sans fil et ports USB",
@@ -5227,6 +5500,41 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "370e77d2-2f2d-4fc3-aa93-d997c9e20f7e",
+    "ref": "20648B",
+    "nom": "Sac à Dos à Cordon Coton et Liège",
+    "description": "Sac à dos écologique et réutilisable en coton naturel 280 g avec base en liège, fermé par un cordon épais.",
+    "dimensions": "46 × 38 × 24 cm",
+    "categorie": "evenements",
+    "categorie_label": "Événements, Été & Loisirs",
+    "categorie_num": "10",
+    "photos": [
+      "MBC_20648B_1797206400000_0.webp",
+      "MBC_20648B_1797206400000_1.webp",
+      "MBC_20648B_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:45.174128",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "evenements",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "374a3d73-53a6-4783-9ce0-58a1241ccad4",
     "ref": "30109-30110",
     "nom": "Trophée Rond en Cristal — 2 tailles",
@@ -5494,6 +5802,78 @@
       "Pelliculage brillant recto",
       "Pelliculage mat recto"
     ],
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "3beff0b9-8879-45a8-ac35-77b5f8a40c93",
+    "ref": "1211B",
+    "nom": "Chargeur sans fil MagSafe Pliable 3 en 1",
+    "description": "Station de recharge sans fil pliable et compacte pour recharger en même temps un smartphone compatible MagSafe, une Apple Watch et des AirPods. Fixation magnétique du téléphone. Livrée avec adaptateurs USB, câble USB-C et accessoires pour carte SIM.",
+    "dimensions": "",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_1211B_1797206400000_0.webp",
+      "MBC_1211B_1797206400000_1.webp",
+      "MBC_1211B_1797206400000_2.webp",
+      "MBC_1211B_1797206400000_3.webp",
+      "MBC_1211B_1797206400000_4.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:41.64999",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "3c0258a5-ce95-4e9d-8646-76e442e9c624",
+    "ref": "26-271",
+    "nom": "Porte-clés de Luxe",
+    "description": "Porte-clés en métal et simili cuir premium avec plaque métallique et double anneau. Livré dans un coffret en carton noir.",
+    "dimensions": "",
+    "categorie": "porte_cles",
+    "categorie_label": "Porte-clés",
+    "categorie_num": "09",
+    "photos": [
+      "MBC_26_271_1797206400000_0.webp",
+      "MBC_26_271_1797206400000_1.webp",
+      "MBC_26_271_1797206400000_2.webp",
+      "MBC_26_271_1797206400000_3.webp",
+      "MBC_26_271_1797206400000_4.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:44.214981",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "porte_cles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
     "couleurs_cles": null,
     "couleurs_autres_100": false,
     "emplacements": null,
@@ -6587,6 +6967,41 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "494d87ed-2fe5-49b0-ad09-be59b52663e0",
+    "ref": "4132",
+    "nom": "Sac Kraft 100 g/m², 41 × 32 × 12 cm",
+    "description": "Sac en papier kraft 100 g/m² de premier choix, à soufflet et poignées torsadées solides. Carton de 250 pièces.",
+    "dimensions": "41 × 32 × 12 cm",
+    "categorie": "evenements",
+    "categorie_label": "Événements, Été & Loisirs",
+    "categorie_num": "10",
+    "photos": [
+      "MBC_4132_1797206400000_0.webp",
+      "MBC_4132_1797206400000_1.webp",
+      "MBC_4132_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:44.989473",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "evenements",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "499d07b4-e12e-4e44-9e09-47e39f03c307",
     "ref": "4146",
     "nom": "Haut-parleur Bluetooth avec chargeur sans fil et support",
@@ -7465,6 +7880,74 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "51d2b283-6d9f-4fe8-b6a1-47e2ba531e0a",
+    "ref": "25-16",
+    "nom": "Porte-documents Premium à poignée",
+    "description": "Porte-documents en simili cuir premium, plaque métallique en façade, poignée et fermeture zippée, avec bloc-notes A4 et plusieurs rangements intérieurs.",
+    "dimensions": "34 × 26 × 5 cm",
+    "categorie": "cartables",
+    "categorie_label": "Cartables & Porte-documents",
+    "categorie_num": "03",
+    "photos": [
+      "MBC_25_16_1797206400000_0.webp",
+      "MBC_25_16_1797206400000_1.webp",
+      "MBC_25_16_1797206400000_2.webp",
+      "MBC_25_16_1797206400000_3.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:43.898397",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "cartables"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "52908c2f-8dd5-4e42-a1b2-380effd291bc",
+    "ref": "25-73",
+    "nom": "Trophée Sublimation Rectangle",
+    "description": "Trophée rectangulaire en cristal à zone blanche imprimable en sublimation, sur double socle. Emballage : boîte en carton.",
+    "dimensions": "22,5 × 20 × 15,5 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_73_1797206400000_0.webp",
+      "MBC_25_73_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:47.900857",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "52bfc260-d0a8-4020-995f-4d0da2a5803c",
     "ref": "40221",
     "nom": "Stylo en aluminium brillant",
@@ -7864,6 +8347,39 @@
       "noir"
     ],
     "couleurs_autres_100": true,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "568062a7-786f-4be7-8466-5fecd4b80e9e",
+    "ref": "25-90",
+    "nom": "Trophée Signature Cristal",
+    "description": "Trophée en cristal à colonne torsadée surmontée d'une sphère, sur double socle arrondi. Emballage : boîte en carton.",
+    "dimensions": "31,5 cm — Socle 8 × 8 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_90_1797206400000_0.webp",
+      "MBC_25_90_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:45.665961",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
     "emplacements": null,
     "couleurs_autres_50": false
   },
@@ -8313,6 +8829,39 @@
     "matiere": "100% polyester, effet mate, fermeture éclair sur le devant",
     "grammage": "",
     "techniques_marquage": [],
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "5a97328d-707d-4e16-b6be-718d47db40be",
+    "ref": "25-75",
+    "nom": "Trophée VIP Rond avec Motifs",
+    "description": "Trophée rond en cristal à motifs sur double socle arrondi. Livré dans un coffret en bois laqué noir.",
+    "dimensions": "23 × 19,6 × 20 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_75_1797206400000_0.webp",
+      "MBC_25_75_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:45.304064",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
     "couleurs_cles": null,
     "couleurs_autres_100": false,
     "emplacements": null,
@@ -9118,6 +9667,43 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "64084e5e-afee-4ae6-925f-6d0d5272e045",
+    "ref": "26-280",
+    "nom": "Porte-cartes Magnétique MagSafe",
+    "description": "Porte-cartes en simili cuir noir avec plaque métallique, qui se fixe au dos du téléphone grâce à un système magnétique compatible MagSafe. Rangements intérieurs pour les cartes.",
+    "dimensions": "10,5 × 7 cm",
+    "categorie": "porte_cles",
+    "categorie_label": "Porte-clés",
+    "categorie_num": "09",
+    "photos": [
+      "MBC_26_280_1797206400000_0.webp",
+      "MBC_26_280_1797206400000_1.webp",
+      "MBC_26_280_1797206400000_2.webp",
+      "MBC_26_280_1797206400000_3.webp",
+      "MBC_26_280_1797206400000_4.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:44.497522",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "porte_cles",
+      "hightech"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "64320095-cbe0-468d-b35f-6fa2b0f68349",
     "ref": "5152",
     "nom": "Haut-parleur Bluetooth bambou et gris",
@@ -9200,6 +9786,39 @@
     "bestseller": false,
     "categories": [
       "cartables"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "65894869-49be-4ea5-bf40-07c91037f420",
+    "ref": "26-282",
+    "nom": "Câble de Recharge Rapide avec Mousqueton",
+    "description": "Câble USB-C vers USB-C en métal et nylon tressé, recharge jusqu'à 240 W, avec mousqueton métallique pour l'accrocher à un sac ou à des clés. Emballage individuel.",
+    "dimensions": "",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_26_282_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:42.41734",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech",
+      "porte_cles"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -9938,6 +10557,38 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "6bb1b5aa-24ce-414b-99fa-61af869a9eb0",
+    "ref": "25-85&25-86",
+    "nom": "Trophée Octogone en Bois — 2 tailles",
+    "description": "Trophée octogonal en cristal sur double socle en bois. Deux tailles (réf. 25-85 et 25-86). Emballage : coffret en bois.",
+    "dimensions": "H 21,3 cm, Ø 18 cm — H 18,2 cm, Ø 15 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_85_25_86_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:47.03377",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "6bedc2a1-2694-461c-b2be-72cb348e500f",
     "ref": "IMG-1314",
     "nom": "Stylo plastique blanc à garniture colorée",
@@ -10067,6 +10718,39 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "6d831e73-04f2-4967-9a32-185810d3eb62",
+    "ref": "30108",
+    "nom": "Trophée Honneur en Cristal",
+    "description": "Trophée rond en cristal entouré d'une couronne de laurier gravée, posé sur deux boules en cristal. Emballage : boîte en carton.",
+    "dimensions": "20,2 × 18 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_30108_1797206400000_0.webp",
+      "MBC_30108_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:46.607818",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "6e01eba9-47b5-448a-a555-c5b69f772c9c",
     "ref": "40191",
     "nom": "Mug Thermos Isotherme Inox et Bambou",
@@ -10085,6 +10769,40 @@
     "categories": [
       "mugs_gourdes",
       "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "6e274bda-11b3-40fb-93a0-9897bf48b1e1",
+    "ref": "51006",
+    "nom": "Mug Inox Isotherme 380 ml",
+    "description": "Gobelet isotherme en acier inoxydable, intérieur SUS 304 sans BPA, avec couvercle en PVC. Livré dans une boîte cartonnée blanche.",
+    "dimensions": "11,3 × 7,8 cm — 380 ml",
+    "categorie": "mugs_gourdes",
+    "categorie_label": "Mugs & Gourdes",
+    "categorie_num": "07",
+    "photos": [
+      "MBC_51006_1797206400000_0.webp",
+      "MBC_51006_1797206400000_1.webp",
+      "MBC_51006_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:39.835578",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "mugs_gourdes"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -10328,6 +11046,41 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "729fba0a-c9bd-409c-9b9d-5be289cffba3",
+    "ref": "25-41",
+    "nom": "Bouteille Isotherme 500 ml, bouchon porte-clés",
+    "description": "Bouteille isotherme à double paroi en acier inoxydable, intérieur SUS 304, avec bouchon muni d'un anneau porte-clés. Livrée dans une boîte cartonnée blanche.",
+    "dimensions": "25 × 6,8 cm — 500 ml",
+    "categorie": "mugs_gourdes",
+    "categorie_label": "Mugs & Gourdes",
+    "categorie_num": "07",
+    "photos": [
+      "MBC_25_41_1797206400000_0.webp",
+      "MBC_25_41_1797206400000_1.webp",
+      "MBC_25_41_1797206400000_2.webp",
+      "MBC_25_41_1797206400000_3.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:40.283288",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "mugs_gourdes"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "734dadcc-080c-41f3-8dde-a0afeea9da33",
     "ref": "1233",
     "nom": "Cube à Papier Écologique Multifonctions",
@@ -10345,6 +11098,39 @@
     "bestseller": false,
     "categories": [
       "bureau"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "735aad5f-e98b-4c21-b2ca-198ea8fad53c",
+    "ref": "25-88",
+    "nom": "Trophée Excellence en Bois",
+    "description": "Trophée en bois en forme de stèle, avec plaque argentée gravable. Emballage : boîte en carton.",
+    "dimensions": "28,4 × 10,5 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_88_1797206400000_0.webp",
+      "MBC_25_88_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:45.78592",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -10621,6 +11407,39 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "75f544c4-81b4-4a8f-a45e-23427839597b",
+    "ref": "25-89",
+    "nom": "Trophée Prestige",
+    "description": "Trophée en cristal à pans coupés, orné d'étoiles gravées au laser, sur socle noir. Emballage : boîte en carton.",
+    "dimensions": "25,8 × 16 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_89_1797206400000_0.webp",
+      "MBC_25_89_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:46.756868",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "762e96bb-de08-43a7-9f78-0038abd02acc",
     "ref": "19189",
     "nom": "Tour de Cou en Polyester",
@@ -10801,6 +11620,39 @@
     "couleurs_cles": [
       "entierement_personnalisable"
     ],
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "76eed678-0441-44f0-ab7d-a0eb43b76a13",
+    "ref": "25-74",
+    "nom": "Trophée Sublimation Rond",
+    "description": "Trophée octogonal en cristal à zone blanche imprimable en sublimation, sur double socle. Emballage : boîte en carton.",
+    "dimensions": "20,5 × 18 × 18 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_74_1797206400000_0.webp",
+      "MBC_25_74_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:48.032647",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
     "couleurs_autres_100": false,
     "emplacements": null,
     "couleurs_autres_50": false
@@ -11316,6 +12168,43 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "7b832c6b-7128-448c-a4c2-8ccc58da5912",
+    "ref": "MG-5",
+    "nom": "Clé USB Twist avec USB-C 32 Go",
+    "description": "Clé USB double connecteur USB et USB-C en métal et PVC, avec clip rotatif et porte-clés. Livrée dans une boîte en PVC transparent.",
+    "dimensions": "32 Go",
+    "categorie": "cles_usb",
+    "categorie_label": "Clés USB",
+    "categorie_num": "05",
+    "photos": [
+      "MBC_MG_5_1797206400000_0.webp",
+      "MBC_MG_5_1797206400000_1.webp",
+      "MBC_MG_5_1797206400000_2.webp",
+      "MBC_MG_5_1797206400000_3.webp",
+      "MBC_MG_5_1797206400000_4.webp",
+      "MBC_MG_5_1797206400000_5.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:42.56543",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "cles_usb"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "7b86395b-7ea1-42c3-8c74-c77399f51b2b",
     "ref": "25-47",
     "nom": "Parapluie premium de golf",
@@ -11708,6 +12597,44 @@
     "bestseller": false,
     "categories": [
       "evenements",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "8040973d-faf8-4556-86bd-5ef831dcf997",
+    "ref": "51005",
+    "nom": "Mug Inox Isotherme 500 ml, base liège",
+    "description": "Mug isotherme en acier inoxydable, intérieur SUS 304 sans BPA, avec base en liège et couvercle coulissant en PVC. Livré dans une boîte cartonnée kraft.",
+    "dimensions": "11,3 × 7,8 cm — 500 ml",
+    "categorie": "mugs_gourdes",
+    "categorie_label": "Mugs & Gourdes",
+    "categorie_num": "07",
+    "photos": [
+      "MBC_51005_1797206400000_0.webp",
+      "MBC_51005_1797206400000_1.webp",
+      "MBC_51005_1797206400000_2.webp",
+      "MBC_51005_1797206400000_3.webp",
+      "MBC_51005_1797206400000_4.webp",
+      "MBC_51005_1797206400000_5.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:40.428704",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "mugs_gourdes",
       "ecologique"
     ],
     "fournisseur": "maroc_business_company",
@@ -12222,6 +13149,39 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "85c550a3-664b-4aa8-843a-30769ccd3398",
+    "ref": "25-81",
+    "nom": "Trophée Globe",
+    "description": "Trophée en cristal en forme de voile, avec globe en cristal sur socle noir. Emballage : boîte en carton.",
+    "dimensions": "24 × 22 × 10,9 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_81_1797206400000_0.webp",
+      "MBC_25_81_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:45.948893",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "8616aca2-fadc-4305-9d89-ead2bfbaa1c8",
     "ref": "COF-007",
     "nom": "Coffret 5 Pieces Bloc-notes & Chargeur Portable",
@@ -12489,6 +13449,38 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "87f656e0-eae1-409f-88c8-716327a8da3d",
+    "ref": "MG-108",
+    "nom": "Clé USB Clé Noire 16 Go",
+    "description": "Clé USB en forme de clé, en métal noir mat. Livrée dans un coffret en PVC transparent.",
+    "dimensions": "16 Go",
+    "categorie": "cles_usb",
+    "categorie_label": "Clés USB",
+    "categorie_num": "05",
+    "photos": [
+      "MBC_MG_108_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:42.687123",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "cles_usb"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "8800235d-9051-4533-85ee-97815c0ad1c8",
     "ref": "BN-001",
     "nom": "Bloc-notes Relief Vagues",
@@ -12539,6 +13531,39 @@
     "bestseller": true,
     "categories": [
       "bloc-notes"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "88b82748-db42-4eb3-8eaf-614bd86520b0",
+    "ref": "25-77",
+    "nom": "Trophée Succès",
+    "description": "Trophée en cristal en forme de flamme, bordé d'un épi gravé, sur double socle en bois. Emballage : boîte en carton.",
+    "dimensions": "23,3 × 13,7 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_77_1797206400000_0.webp",
+      "MBC_25_77_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:47.474465",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -14164,6 +15189,76 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "9a0df1c6-ef70-44e9-8f46-a36130f4799f",
+    "ref": "26-45",
+    "nom": "Porte-documents Premium",
+    "description": "Porte-documents en simili cuir premium avec poignée et fermeture zippée, bloc-notes A4 et plusieurs rangements intérieurs.",
+    "dimensions": "34 × 26 × 5 cm",
+    "categorie": "cartables",
+    "categorie_label": "Cartables & Porte-documents",
+    "categorie_num": "03",
+    "photos": [
+      "MBC_26_45_1797206400000_0.webp",
+      "MBC_26_45_1797206400000_1.webp",
+      "MBC_26_45_1797206400000_2.webp",
+      "MBC_26_45_1797206400000_3.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:43.754477",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "cartables"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "9a5b9eab-e0e0-47d7-a1ff-04e01faa616e",
+    "ref": "25-15",
+    "nom": "Tapis de Souris Chargeur sans fil 15 W",
+    "description": "Tapis de souris en simili cuir et bois effet noyer, avec chargeur sans fil 15 W intégré, porte-téléphone et porte-stylos.",
+    "dimensions": "24 × 23 cm",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_25_15_1797206400000_0.webp",
+      "MBC_25_15_1797206400000_1.webp",
+      "MBC_25_15_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:40.798282",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech",
+      "bureau"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "9a814b80-7674-4483-98ab-f631d471be1b",
     "ref": "MG-12",
     "nom": "Clé USB Métal Twist Full Black",
@@ -14916,6 +16011,42 @@
     "bestseller": false,
     "categories": [
       "autres_objets"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "a2ec3a2a-73c0-4e88-ad58-f8822cab47aa",
+    "ref": "26-281",
+    "nom": "Enceinte Bluetooth Magnétique avec LED",
+    "description": "Enceinte Bluetooth en ABS et tissu qui se fixe au dos du téléphone et lui sert de support. Batterie 300 mAh, 5 W, environ 2 h 30 d'autonomie à volume moyen. Livrée avec câble de recharge USB dans une boîte en papier noir.",
+    "dimensions": "6 × 4,7 cm",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_26_281_1797206400000_0.webp",
+      "MBC_26_281_1797206400000_1.webp",
+      "MBC_26_281_1797206400000_2.webp",
+      "MBC_26_281_1797206400000_3.webp",
+      "MBC_26_281_1797206400000_4.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:40.931439",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -15808,6 +16939,38 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "aa994b4d-72fb-4fc5-a254-02aecc2228c9",
+    "ref": "40168",
+    "nom": "Powerbank 10000 mAh Fast Charge 3 en 1",
+    "description": "Powerbank en métal de 10000 mAh avec support de téléphone pliable et affichage digital de la charge. Charge rapide et chargeur sans fil MagSafe pour téléphone, montre et écouteurs, câbles de recharge inclus.",
+    "dimensions": "10,3 × 6,6 × 1,5 cm",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_40168_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:41.308543",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "aabeba4f-19c8-4eb2-9e47-88c5782c11bc",
     "ref": "24568",
     "nom": "Sac en Papier de Luxe Plastifié Mat",
@@ -15825,6 +16988,39 @@
     "bestseller": false,
     "categories": [
       "evenements"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "aae044c1-b95f-475b-9b83-b7e87e414e85",
+    "ref": "25-70&25-71",
+    "nom": "Trophée Maroc Artisanal — 2 tailles",
+    "description": "Trophée en cristal en forme d'arche, au contour gravé d'un motif artisanal marocain, sur socle noir. Deux tailles (réf. 25-70 et 25-71). Emballage : boîte en carton.",
+    "dimensions": "Petit : 19,2 × 15,9 × 11,6 cm — Grand : 21 × 18 × 13,6 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_70_25_71_1797206400000_0.webp",
+      "MBC_25_70_25_71_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:45.533511",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -16206,6 +17402,41 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "ae12bb39-6a11-4f01-b344-732e95f1ebc1",
+    "ref": "26-272",
+    "nom": "Porte-clés Exclusif Liège",
+    "description": "Porte-clés en métal et liège avec plaque métallique gravable et double anneau. Livré dans un coffret en carton.",
+    "dimensions": "Porte-clés 8,6 cm — Boîte 11 × 5 cm",
+    "categorie": "porte_cles",
+    "categorie_label": "Porte-clés",
+    "categorie_num": "09",
+    "photos": [
+      "MBC_26_272_1797206400000_0.webp",
+      "MBC_26_272_1797206400000_1.webp",
+      "MBC_26_272_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:44.341579",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "porte_cles",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "aed8cb73-a896-42b1-a7f8-d2539a9d6475",
     "ref": "PR-033",
     "nom": "Berlingot",
@@ -16459,6 +17690,40 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "b2851104-ba33-4f49-ad2a-266371f33019",
+    "ref": "680112",
+    "nom": "Powerbank 5000 mAh 2 en 1",
+    "description": "Powerbank 5000 mAh avec chargeur sans fil pour montre (2,5 W), câbles USB-C et Lightning intégrés et attache porte-clés. Logo lumineux sur le modèle noir.",
+    "dimensions": "",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_680112_1797206400000_0.webp",
+      "MBC_680112_1797206400000_1.webp",
+      "MBC_680112_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:41.501167",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "b296d314-223b-4014-a1a2-b0f173a4fac4",
     "ref": "30086",
     "nom": "Porte-clés cordon tressé et métal chromé",
@@ -16589,6 +17854,41 @@
       "Pelliculage brillant recto",
       "Pelliculage mat recto"
     ],
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "b499f2cd-51ba-4da1-bec3-0c54eaec22c6",
+    "ref": "26-453",
+    "nom": "Sac en Coton et Jute",
+    "description": "Sac en coton naturel avec côtés et base en jute, anses en corde torsadée. Spacieux et résistant.",
+    "dimensions": "29 × 24 × 14 cm",
+    "categorie": "evenements",
+    "categorie_label": "Événements, Été & Loisirs",
+    "categorie_num": "10",
+    "photos": [
+      "MBC_26_453_1797206400000_0.webp",
+      "MBC_26_453_1797206400000_1.webp",
+      "MBC_26_453_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:44.65981",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "evenements",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
     "couleurs_cles": null,
     "couleurs_autres_100": false,
     "emplacements": null,
@@ -16899,6 +18199,39 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "b7f41e26-4dd7-4c46-906c-88af77300e26",
+    "ref": "25-91",
+    "nom": "Trophée Foot Doré",
+    "description": "Trophée en cristal surmonté d'une figurine de footballeur dorée, sur double socle carré. Emballage : boîte en carton.",
+    "dimensions": "32,7 × 16,7 × 5,5 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_91_1797206400000_0.webp",
+      "MBC_25_91_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:46.0851",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "b8665229-6b26-489f-adb9-0b066f7ce1a0",
     "ref": "40195",
     "nom": "Gourde en Aluminium avec Mousqueton",
@@ -16917,6 +18250,39 @@
     "bestseller": false,
     "categories": [
       "mugs_gourdes"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "b9480078-aba7-48f0-95dd-a9db4bdab3b8",
+    "ref": "25-78",
+    "nom": "Trophée Classique",
+    "description": "Trophée rectangulaire en cristal à angles coupés, sur double socle en bois. Emballage : boîte en carton.",
+    "dimensions": "21 × 12,7 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_78_1797206400000_0.webp",
+      "MBC_25_78_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:47.346642",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -17252,6 +18618,39 @@
     "bestseller": false,
     "categories": [
       "mugs_gourdes"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "bd433898-1a30-4055-ab40-e235dfd9af28",
+    "ref": "25-92",
+    "nom": "Trophée Raquette Dorée",
+    "description": "Trophée en cristal surmonté d'une figurine de joueur de raquette dorée, sur double socle carré. Emballage : boîte en carton.",
+    "dimensions": "34 × 17 × 5,5 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_92_1797206400000_0.webp",
+      "MBC_25_92_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:46.218854",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -17724,6 +19123,45 @@
     "matiere": "Classique Mat",
     "grammage": "150 g/m²",
     "techniques_marquage": [],
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "c1e6de08-7903-47de-a638-3a0ff6c5ba52",
+    "ref": "311112",
+    "nom": "Multi-câbles 125 cm",
+    "description": "Câble de recharge universel multi-connecteurs : entrées USB-A et USB-C, sorties USB-C et Micro-USB. Livré dans un étui transparent.",
+    "dimensions": "125 cm",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_311112_1797206400000_0.webp",
+      "MBC_311112_1797206400000_1.webp",
+      "MBC_311112_1797206400000_2.webp",
+      "MBC_311112_1797206400000_3.webp",
+      "MBC_311112_1797206400000_4.webp",
+      "MBC_311112_1797206400000_5.webp",
+      "MBC_311112_1797206400000_6.webp",
+      "MBC_311112_1797206400000_7.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:42.256691",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
     "couleurs_cles": null,
     "couleurs_autres_100": false,
     "emplacements": null,
@@ -18788,6 +20226,40 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "ccc5daf6-81ee-48fb-9136-20348c73965d",
+    "ref": "1235",
+    "nom": "Tapis de Souris Simili Cuir avec Repose-poignet",
+    "description": "Tapis de souris en simili cuir noir avec repose-poignet rembourré.",
+    "dimensions": "",
+    "categorie": "bureau",
+    "categorie_label": "Bureau",
+    "categorie_num": "06",
+    "photos": [
+      "MBC_1235_1797206400000_0.webp",
+      "MBC_1235_1797206400000_1.webp",
+      "MBC_1235_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:43.347514",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "bureau"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "cce8b190-21f8-4462-9254-735d98e15e2d",
     "ref": "ET629B",
     "nom": "Horloge de bureau en bambou carrée",
@@ -18984,6 +20456,38 @@
     "categories": [
       "bloc-notes",
       "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "cdd524bc-5bfd-4fb7-8574-cc44b8fb2f21",
+    "ref": "25-84",
+    "nom": "Trophée Octogone, petite taille",
+    "description": "Trophée octogonal en cristal sur double socle, petite taille de la gamme des trophées octogone. Emballage : boîte en carton.",
+    "dimensions": "H 18 cm — Ø 16 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_84_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:46.907515",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -19429,6 +20933,39 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "d3804b35-3bdb-462e-b709-77d3c353e893",
+    "ref": "25-93",
+    "nom": "Trophée Étoile de Luxe",
+    "description": "Trophée en cristal surmonté d'une étoile dorée ou argentée, sur double socle avec plaque gravable. Emballage : boîte en carton.",
+    "dimensions": "33 × 9,5 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_93_1797206400000_0.webp",
+      "MBC_25_93_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:46.466425",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "d446a0a4-d622-4d40-a275-3f1f0e12c5af",
     "ref": "30105-30106-30107",
     "nom": "Trophée Rectangle à Double Socle — 3 tailles",
@@ -19449,6 +20986,75 @@
     "bestseller": true,
     "categories": [
       "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "d4d5efe2-d5af-4420-8355-12e0f238c315",
+    "ref": "25-82&25-83",
+    "nom": "Trophée Spectrum — 2 tailles",
+    "description": "Trophée en cristal à facettes sur double socle noir. Deux tailles (réf. 25-82 et 25-83). Emballage : boîte en carton.",
+    "dimensions": "23 × 20,5 × 16,5 cm — 20,5 × 18 × 14,5 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_82_25_83_1797206400000_0.webp",
+      "MBC_25_82_25_83_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:47.760482",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "d4e1ef7e-9465-4fe2-bfaa-81681e618166",
+    "ref": "26-227",
+    "nom": "Porte-stylos Post-it",
+    "description": "Porte-stylos pliable en carton, facile à transporter, garni de 400 feuilles de notes en 4 couleurs, 50 notes adhésives jaunes et 5 × 25 marque-pages adhésifs de couleur.",
+    "dimensions": "17 × 9 cm",
+    "categorie": "bureau",
+    "categorie_label": "Bureau",
+    "categorie_num": "06",
+    "photos": [
+      "MBC_26_227_1797206400000_0.webp",
+      "MBC_26_227_1797206400000_1.webp",
+      "MBC_26_227_1797206400000_2.webp",
+      "MBC_26_227_1797206400000_3.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:42.960301",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "bureau",
+      "ecologique"
     ],
     "fournisseur": "maroc_business_company",
     "univers": "goodies",
@@ -19942,6 +21548,39 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "db772c47-9865-4e2a-a573-a3d65a7a5be7",
+    "ref": "25-87",
+    "nom": "Trophée Étoile en Bois",
+    "description": "Étoile en cristal sur double socle en bois. Emballage : boîte en carton.",
+    "dimensions": "22 × 17,4 × 19,5 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_87_1797206400000_0.webp",
+      "MBC_25_87_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:47.615266",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "db792c79-662f-43d2-acf6-e63d45588712",
     "ref": "PF-242B",
     "nom": "Coffret Premium Carnet, Stylo & Porte-cartes",
@@ -19961,6 +21600,41 @@
       "coffrets"
     ],
     "fournisseur": "imagia",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "db808936-f8a9-4f5b-96f7-5882f53d7192",
+    "ref": "51010",
+    "nom": "Mug Métal Bambou 350 ml",
+    "description": "Mug en métal à intérieur plastique, avec couvercle transparent à ouverture coulissante et base en bambou. Livré dans une boîte en carton kraft.",
+    "dimensions": "12 × 7,5 × 8,6 cm — 350 ml",
+    "categorie": "mugs_gourdes",
+    "categorie_label": "Mugs & Gourdes",
+    "categorie_num": "07",
+    "photos": [
+      "MBC_51010_1797206400000_0.webp",
+      "MBC_51010_1797206400000_1.webp",
+      "MBC_51010_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:39.580863",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "mugs_gourdes",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
     "univers": "goodies",
     "tailles": null,
     "couleurs": null,
@@ -20654,6 +22328,41 @@
     "categories": [
       "coffrets",
       "cles_usb",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "e5037bc7-700d-4f38-bcef-40ab26eb7be0",
+    "ref": "1100",
+    "nom": "Powerbank sans fil en Bois 10000 mAh",
+    "description": "Powerbank 10000 mAh en bois avec chargeur sans fil rapide 15 W 3 en 1 et support de téléphone dépliable.",
+    "dimensions": "",
+    "categorie": "hightech",
+    "categorie_label": "High-Tech",
+    "categorie_num": "04",
+    "photos": [
+      "MBC_1100_1797206400000_0.webp",
+      "MBC_1100_1797206400000_1.webp",
+      "MBC_1100_1797206400000_2.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:41.083509",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "hightech",
       "ecologique"
     ],
     "fournisseur": "maroc_business_company",
@@ -22066,6 +23775,42 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "f3fb5250-256a-4d91-9769-68865a981ec9",
+    "ref": "51008",
+    "nom": "Gourde de Sport Transparente 750 ml",
+    "description": "Gourde en plastique transparent à finition brillante, avec bouchon à ouverture facile, verrou de sécurité contre l'ouverture accidentelle et dragonne latérale.",
+    "dimensions": "23 × 6,4 cm — 750 ml",
+    "categorie": "mugs_gourdes",
+    "categorie_label": "Mugs & Gourdes",
+    "categorie_num": "07",
+    "photos": [
+      "MBC_51008_1797206400000_0.webp",
+      "MBC_51008_1797206400000_1.webp",
+      "MBC_51008_1797206400000_2.webp",
+      "MBC_51008_1797206400000_3.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:40.053856",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "mugs_gourdes",
+      "evenements"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "f48c415a-e632-42c4-9aa2-3f2300725735",
     "ref": "COF-001",
     "nom": "Coffret 4 Pieces Carnet, Mug Isotherme & Porte-cles",
@@ -22581,6 +24326,72 @@
       "cles_usb"
     ],
     "fournisseur": "imagia",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "f7dcb551-5138-4fc2-b255-92aecbcb3313",
+    "ref": "MG-14",
+    "nom": "Clé USB Bois Twist 16 Go",
+    "description": "Clé USB au corps en bois, avec capot rotatif en métal noir qui protège le connecteur. Livrée dans une boîte en papier naturel.",
+    "dimensions": "16 Go",
+    "categorie": "cles_usb",
+    "categorie_label": "Clés USB",
+    "categorie_num": "05",
+    "photos": [
+      "MBC_MG_14_1797206400000_0.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:42.822686",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "cles_usb",
+      "ecologique"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "f8052522-815d-4b1d-b7be-fa0ada376bb2",
+    "ref": "25-79&25-80",
+    "nom": "Cube Cristal 3D — 2 tailles",
+    "description": "Bloc de cristal destiné à la gravure laser en 3D d'un logo ou d'un motif à l'intérieur du verre. Deux tailles (réf. 25-79 et 25-80). Emballage : boîte en carton.",
+    "dimensions": "Petit : 7,8 × 4,9 cm — Grand : 9,8 × 5,9 cm",
+    "categorie": "trophees_medailles",
+    "categorie_label": "Trophées & Médailles",
+    "categorie_num": "11",
+    "photos": [
+      "MBC_25_79_25_80_1797206400000_0.webp",
+      "MBC_25_79_25_80_1797206400000_1.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:48.150547",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "trophees_medailles"
+    ],
+    "fournisseur": "maroc_business_company",
     "univers": "goodies",
     "tailles": null,
     "couleurs": null,
@@ -23205,6 +25016,41 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "fd6bdfc8-6a40-4098-a276-6c6e810b64a5",
+    "ref": "25-40",
+    "nom": "Mug Métal avec Cordon 400 ml",
+    "description": "Mug de voyage à extérieur en métal et intérieur en plastique, avec cordon de transport. Livré dans une boîte cartonnée blanche.",
+    "dimensions": "14 × 6,7 cm — 400 ml",
+    "categorie": "mugs_gourdes",
+    "categorie_label": "Mugs & Gourdes",
+    "categorie_num": "07",
+    "photos": [
+      "MBC_25_40_1797206400000_0.webp",
+      "MBC_25_40_1797206400000_1.webp",
+      "MBC_25_40_1797206400000_2.webp",
+      "MBC_25_40_1797206400000_3.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:40.57671",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "mugs_gourdes"
+    ],
+    "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "fd7c42e2-32a3-4bba-8e6b-d5106ae83b42",
     "ref": "IMG-1084",
     "nom": "Clé USB Métal avec Porte-clé Cuir 16 Go",
@@ -23326,6 +25172,43 @@
       "hightech"
     ],
     "fournisseur": "imagia",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "ff9076ef-37d3-4b32-9d76-881370c8bdeb",
+    "ref": "26-270",
+    "nom": "Porte-clés Exclusif",
+    "description": "Porte-clés en métal et simili cuir texturé, avec double anneau. Livré dans un coffret en carton noir.",
+    "dimensions": "12 cm",
+    "categorie": "porte_cles",
+    "categorie_label": "Porte-clés",
+    "categorie_num": "09",
+    "photos": [
+      "MBC_26_270_1797206400000_0.webp",
+      "MBC_26_270_1797206400000_1.webp",
+      "MBC_26_270_1797206400000_2.webp",
+      "MBC_26_270_1797206400000_3.webp",
+      "MBC_26_270_1797206400000_4.webp",
+      "MBC_26_270_1797206400000_5.webp"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-18T21:39:44.076595",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "porte_cles"
+    ],
+    "fournisseur": "maroc_business_company",
     "univers": "goodies",
     "tailles": null,
     "couleurs": null,
