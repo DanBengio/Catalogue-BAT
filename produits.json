@@ -491,7 +491,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:44.824515",
     "actif": false,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "coffrets",
       "ecologique"
@@ -1220,12 +1220,15 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT-004_1_vue_principale.jpg"
+      "BT_BT-004_mockup_face_blanc-v2.jpg",
+      "BT_BT-004_mockup_dos_blanc-v2.jpg",
+      "BT_BT-004_mockup_face_noir-v2.jpg",
+      "BT_BT-004_mockup_dos_noir-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:03.04654",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -1481,7 +1484,7 @@
     "ordre": 31,
     "created_at": "2026-08-12T21:13:46.209706",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "ecriture"
     ],
@@ -1682,12 +1685,13 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_GIL001_1789728843940_0.jpg"
+      "BT_GIL001_mockup_face_noir-v2.jpg",
+      "BT_GIL001_mockup_dos_noir-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-18T10:48:10.520502",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -1844,7 +1848,7 @@
     "ordre": 0,
     "created_at": "2026-08-12T15:51:12.354685",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -2035,14 +2039,17 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT_008_1788530520036_1.jpg",
-      "BT_BT_008_1788530519582_0.jpg",
-      "BT_BT_008_1788530520307_2.jpg"
+      "BT_BT-008_mockup_face_noir-v2.jpg",
+      "BT_BT-008_mockup_dos_noir-v2.jpg",
+      "BT_BT-008_mockup_face_blanc-v2.jpg",
+      "BT_BT-008_mockup_dos_blanc-v2.jpg",
+      "BT_BT-008_mockup_face_gris-chine-v2.jpg",
+      "BT_BT-008_mockup_dos_gris-chine-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:03.587911",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -2291,7 +2298,7 @@
     "ordre": 0,
     "created_at": "2026-09-03T20:45:51.969634",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "sport"
     ],
@@ -2720,7 +2727,7 @@
     "ordre": 0,
     "created_at": "2026-05-11T17:45:19.907697",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "cles_usb"
     ],
@@ -2882,7 +2889,7 @@
     "ordre": 9,
     "created_at": "2026-08-11T10:33:56.430083",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "evenements"
     ],
@@ -3177,7 +3184,7 @@
     "ordre": 0,
     "created_at": "2026-05-11T17:45:19.999526",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "cles_usb"
     ],
@@ -4063,7 +4070,7 @@
     "ordre": 0,
     "created_at": "2026-09-03T20:45:51.444943",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "accessoires"
     ],
@@ -4171,7 +4178,7 @@
     "ordre": 12,
     "created_at": "2026-08-10T21:23:18.901486",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -4198,12 +4205,15 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT-009_1_vue_principale.jpg"
+      "BT_BT-009_mockup_face_blanc-v2.jpg",
+      "BT_BT-009_mockup_dos_blanc-v2.jpg",
+      "BT_BT-009_mockup_face_noir-v2.jpg",
+      "BT_BT-009_mockup_dos_noir-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:03.705781",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -4707,7 +4717,7 @@
     "ordre": 5,
     "created_at": "2026-09-10T16:33:16.809454",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "packaging"
     ],
@@ -5023,7 +5033,7 @@
     "ordre": 10,
     "created_at": "2026-08-11T11:46:57.228276",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "autres_objets"
     ],
@@ -5378,7 +5388,7 @@
     "ordre": 0,
     "created_at": "2026-08-12T15:51:12.9075",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -5688,7 +5698,7 @@
     "ordre": 0,
     "created_at": "2026-08-11T17:31:19.255476",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "autres_objets"
     ],
@@ -6514,7 +6524,7 @@
     "ordre": 10,
     "created_at": "2026-09-10T16:33:14.825499",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "communication"
     ],
@@ -6821,7 +6831,7 @@
     "ordre": 7,
     "created_at": "2026-08-12T12:16:51.655889",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets"
     ],
@@ -7123,7 +7133,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:42.559322",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets"
     ],
@@ -7156,7 +7166,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:44.262965",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets",
       "bloc-notes",
@@ -8303,14 +8313,17 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT_007_1788528789227_0.jpg",
-      "BT_BT_007_1788528789517_1.jpg",
-      "BT_BT_007_1788528789753_2.jpg"
+      "BT_BT-007_mockup_face_gris-chine-v2.jpg",
+      "BT_BT-007_mockup_dos_gris-chine-v2.jpg",
+      "BT_BT-007_mockup_face_blanc-v2.jpg",
+      "BT_BT-007_mockup_dos_blanc-v2.jpg",
+      "BT_BT-007_mockup_face_noir-v2.jpg",
+      "BT_BT-007_mockup_dos_noir-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:03.467496",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -8604,7 +8617,10 @@
     "categorie_label": "Accessoires",
     "categorie_num": "15",
     "photos": [
-      "BT_BT-014_1_vue_principale.jpg"
+      "BT_BT-014_mockup_face_ecru-v2.jpg",
+      "BT_BT-014_mockup_face_blanc-v2.jpg",
+      "BT_BT-014_mockup_face_gris-v2.jpg",
+      "BT_BT-014_mockup_face_noir-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:45:50.979143",
@@ -8694,7 +8710,7 @@
     "ordre": 0,
     "created_at": "2026-09-03T20:45:51.73189",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "accessoires"
     ],
@@ -9551,7 +9567,7 @@
     "ordre": 13,
     "created_at": "2026-08-10T21:23:19.021682",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -9617,7 +9633,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T13:02:07.456905",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "bloc-notes"
     ],
@@ -10170,7 +10186,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T13:02:07.542126",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "bloc-notes"
     ],
@@ -11192,7 +11208,7 @@
     "ordre": 0,
     "created_at": "2026-08-11T17:31:19.040403",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "autres_objets"
     ],
@@ -11565,7 +11581,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:43.024887",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets",
       "mugs_gourdes",
@@ -11731,13 +11747,15 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT_010_1788530183816_0.jpg",
-      "BT_BT_010_1788530184219_1.jpg"
+      "BT_BT-010_mockup_face_gris-chine-v2.jpg",
+      "BT_BT-010_mockup_dos_gris-chine-v2.jpg",
+      "BT_BT-010_mockup_face_blanc-v2.jpg",
+      "BT_BT-010_mockup_dos_blanc-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:03.877611",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -11785,13 +11803,15 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT-006_1_blanc.jpg",
-      "BT_BT-006_2_noir.jpg"
+      "BT_BT-006_mockup_face_blanc-v2.jpg",
+      "BT_BT-006_mockup_dos_blanc-v2.jpg",
+      "BT_BT-006_mockup_face_noir-v2.jpg",
+      "BT_BT-006_mockup_dos_noir-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:03.351915",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -11843,7 +11863,7 @@
     "ordre": 0,
     "created_at": "2026-09-03T20:45:51.276347",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "accessoires"
     ],
@@ -12150,7 +12170,7 @@
     "ordre": 1,
     "created_at": "2026-08-11T10:56:42.102613",
     "actif": false,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "trophees_medailles"
     ],
@@ -12220,7 +12240,7 @@
     "ordre": 11,
     "created_at": "2026-08-11T11:46:57.315216",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "autres_objets"
     ],
@@ -12328,7 +12348,7 @@
     "ordre": 4,
     "created_at": "2026-09-10T16:33:13.320606",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "carterie"
     ],
@@ -12763,7 +12783,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:43.115524",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets"
     ],
@@ -12859,7 +12879,7 @@
     "ordre": 0,
     "created_at": "2026-08-12T20:30:38.178867",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "porte_cles"
     ],
@@ -13136,6 +13156,38 @@
       "cles_usb"
     ],
     "fournisseur": "maroc_business_company",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "855415df-1d8f-457d-987a-c675c1f4baa6",
+    "ref": "B.Bar1",
+    "nom": "Box Bleue",
+    "description": "Box cadeau en carton kraft garnie de frisure de bois : gourde, câble multi-connecteurs, stylo, carnet, porte-clés et carte de vœux. Personnalisable avec le logo de votre entreprise. Vous pouvez aussi composer votre propre box avec les produits du catalogue.",
+    "dimensions": null,
+    "categorie": "coffrets",
+    "categorie_label": "Coffrets",
+    "categorie_num": "01",
+    "photos": [
+      "BT_B-Bar1_1_vue_principale.jpg"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-19T18:48:44.055459",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "coffrets"
+    ],
+    "fournisseur": "bar_a_textile",
     "univers": "goodies",
     "tailles": null,
     "couleurs": null,
@@ -13722,7 +13774,7 @@
     "ordre": 14,
     "created_at": "2026-08-10T21:23:19.143462",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -13856,7 +13908,7 @@
     "ordre": 34,
     "created_at": "2026-08-12T21:13:46.583281",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "ecriture"
     ],
@@ -13921,7 +13973,7 @@
     "ordre": 0,
     "created_at": "2026-08-11T17:31:18.857995",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "autres_objets"
     ],
@@ -13980,14 +14032,17 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT_002_1788531413447_0.jpg",
-      "BT_BT_002_1788531413998_1.jpg",
-      "BT_BT_002_1788531414228_2.jpg"
+      "BT_BT-002_mockup_face_gris-chine-v2.jpg",
+      "BT_BT-002_mockup_dos_gris-chine-v2.jpg",
+      "BT_BT-002_mockup_face_blanc-v2.jpg",
+      "BT_BT-002_mockup_dos_blanc-v2.jpg",
+      "BT_BT-002_mockup_face_noir-v2.jpg",
+      "BT_BT-002_mockup_dos_noir-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:02.778045",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -14215,7 +14270,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:43.68862",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "bloc-notes",
       "coffrets"
@@ -14324,7 +14379,7 @@
     "ordre": 1,
     "created_at": "2026-08-10T21:23:17.319627",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -15305,7 +15360,7 @@
     "ordre": 1,
     "created_at": "2026-08-12T21:13:41.666932",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "ecriture"
     ],
@@ -16231,13 +16286,15 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT_005_1788527912534_0.jpg",
-      "BT_BT_005_1788527912895_1.jpg"
+      "BT_BT-005_mockup_face_noir-v3.jpg",
+      "BT_BT-005_mockup_dos_noir-v2.jpg",
+      "BT_BT-005_mockup_face_blanc-v3.jpg",
+      "BT_BT-005_mockup_dos_blanc-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:03.223669",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "hauts"
     ],
@@ -16284,8 +16341,12 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT-013_1_blanc.jpg",
-      "BT_BT-013_2_gris.jpg"
+      "BT_BT-013_mockup_face_corail-v2.jpg",
+      "BT_BT-013_mockup_dos_corail-v2.jpg",
+      "BT_BT-013_mockup_face_blanc-v2.jpg",
+      "BT_BT-013_mockup_dos_blanc-v2.jpg",
+      "BT_BT-013_mockup_face_gris-chine-v2.jpg",
+      "BT_BT-013_mockup_dos_gris-chine-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:04.27678",
@@ -16880,9 +16941,14 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT_001_1788527866796_0.jpg",
-      "BT_BT_001_1788527867968_2.jpg",
-      "BT_BT_001_1788527867430_1.jpg"
+      "BT_BT-001_mockup_face_bleu-marine-v2.jpg",
+      "BT_BT-001_mockup_dos_bleu-marine-v2.jpg",
+      "BT_BT-001_mockup_face_blanc-v2.jpg",
+      "BT_BT-001_mockup_dos_blanc-v2.jpg",
+      "BT_BT-001_mockup_face_gris-chine-v2.jpg",
+      "BT_BT-001_mockup_dos_gris-chine-v2.jpg",
+      "BT_BT-001_mockup_face_noir-v2.jpg",
+      "BT_BT-001_mockup_dos_noir-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:02.626347",
@@ -17215,7 +17281,7 @@
     "ordre": 4,
     "created_at": "2026-08-10T21:23:17.839602",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -17470,6 +17536,38 @@
       "Pelliculage brillant recto",
       "Pelliculage mat recto"
     ],
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "aee8a93c-16fa-41d9-9371-8e462ae8d94f",
+    "ref": "B.Bar2",
+    "nom": "Box Verte",
+    "description": "Box cadeau en carton kraft garnie de frisure de bois : gourde, clé USB, carnet et stylo. Personnalisable avec le logo de votre entreprise. Vous pouvez aussi composer votre propre box avec les produits du catalogue.",
+    "dimensions": null,
+    "categorie": "coffrets",
+    "categorie_label": "Coffrets",
+    "categorie_num": "01",
+    "photos": [
+      "BT_B-Bar2_1_vue_principale.jpg"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-19T18:48:44.345455",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "coffrets"
+    ],
+    "fournisseur": "bar_a_textile",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
     "couleurs_cles": null,
     "couleurs_autres_100": false,
     "emplacements": null,
@@ -17805,7 +17903,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:42.662822",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets"
     ],
@@ -19531,6 +19629,38 @@
     "couleurs_autres_50": false
   },
   {
+    "id": "c62c2e49-d348-4795-8cac-e28d93e93011",
+    "ref": "B.Bar3",
+    "nom": "Box Prune",
+    "description": "Box cadeau en carton kraft garnie de frisure de bois : gourde, câble multi-connecteurs et powerbank. Personnalisable avec le logo de votre entreprise. Vous pouvez aussi composer votre propre box avec les produits du catalogue.",
+    "dimensions": null,
+    "categorie": "coffrets",
+    "categorie_label": "Coffrets",
+    "categorie_num": "01",
+    "photos": [
+      "BT_B-Bar3_1_vue_principale.jpg"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-19T18:48:44.495211",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "coffrets"
+    ],
+    "fournisseur": "bar_a_textile",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
     "id": "c69eeabf-19e8-49bf-a1cd-d29b94ed0529",
     "ref": "25-52",
     "nom": "Porte-Badge en Plastique Rigide",
@@ -19952,7 +20082,7 @@
     "ordre": 0,
     "created_at": "2026-08-12T15:51:13.200225",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -20517,7 +20647,7 @@
     "ordre": 0,
     "created_at": "2026-08-12T20:30:37.887511",
     "actif": false,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "porte_cles"
     ],
@@ -20983,7 +21113,7 @@
     "ordre": 4,
     "created_at": "2026-08-11T11:13:51.885539",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "trophees_medailles"
     ],
@@ -21085,7 +21215,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:44.355937",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets",
       "bloc-notes",
@@ -21459,7 +21589,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T13:02:06.188789",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "bloc-notes"
     ],
@@ -21864,7 +21994,7 @@
     "ordre": 0,
     "created_at": "2026-08-12T15:51:11.862216",
     "actif": false,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -22301,6 +22431,38 @@
       "Pelliculage brillant recto",
       "Spirale blanche ou noire"
     ],
+    "couleurs_cles": null,
+    "couleurs_autres_100": false,
+    "emplacements": null,
+    "couleurs_autres_50": false
+  },
+  {
+    "id": "e3e6b945-84ff-4f88-a1de-f06a93e4a61f",
+    "ref": "B.Bar4",
+    "nom": "Box Jaune",
+    "description": "Box cadeau en carton kraft garnie de frisure de bois : mug, carnet, stylo et carte de vœux. Personnalisable avec le logo de votre entreprise. Vous pouvez aussi composer votre propre box avec les produits du catalogue.",
+    "dimensions": null,
+    "categorie": "coffrets",
+    "categorie_label": "Coffrets",
+    "categorie_num": "01",
+    "photos": [
+      "BT_B-Bar4_1_vue_principale.jpg"
+    ],
+    "ordre": 0,
+    "created_at": "2026-12-19T18:48:44.646604",
+    "actif": true,
+    "bestseller": false,
+    "categories": [
+      "coffrets"
+    ],
+    "fournisseur": "bar_a_textile",
+    "univers": "goodies",
+    "tailles": null,
+    "couleurs": null,
+    "couleurs_hex": null,
+    "matiere": null,
+    "grammage": null,
+    "techniques_marquage": null,
     "couleurs_cles": null,
     "couleurs_autres_100": false,
     "emplacements": null,
@@ -22815,7 +22977,7 @@
     "ordre": 11,
     "created_at": "2026-08-10T21:23:18.780325",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
@@ -22907,8 +23069,10 @@
     "categorie_label": "Hauts",
     "categorie_num": "14",
     "photos": [
-      "BT_BT_011_1788532172192_1.jpg",
-      "BT_BT_011_1788532171762_0.jpg"
+      "BT_BT-011_mockup_face_blanc-v2.jpg",
+      "BT_BT-011_mockup_dos_blanc-v2.jpg",
+      "BT_BT-011_mockup_face_gris-chine-v2.jpg",
+      "BT_BT-011_mockup_dos_gris-chine-v2.jpg"
     ],
     "ordre": 0,
     "created_at": "2026-09-03T20:46:03.999598",
@@ -23391,7 +23555,7 @@
     "ordre": 29,
     "created_at": "2026-08-12T12:16:53.592634",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets",
       "hightech"
@@ -23957,7 +24121,7 @@
     "ordre": 0,
     "created_at": "2026-09-03T20:45:51.858701",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "accessoires"
     ],
@@ -24181,7 +24345,7 @@
     "ordre": 50,
     "created_at": "2026-08-11T10:33:59.84897",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "evenements"
     ],
@@ -24420,7 +24584,7 @@
     "ordre": 0,
     "created_at": "2026-05-08T12:26:43.412415",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets"
     ],
@@ -24452,7 +24616,7 @@
     "ordre": 0,
     "created_at": "2026-09-03T20:45:51.147908",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "accessoires"
     ],
@@ -24563,7 +24727,7 @@
     "ordre": 36,
     "created_at": "2026-08-11T10:33:58.675833",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "evenements"
     ],
@@ -24595,7 +24759,7 @@
     "ordre": 0,
     "created_at": "2026-08-12T15:51:13.464207",
     "actif": true,
-    "bestseller": true,
+    "bestseller": false,
     "categories": [
       "mugs_gourdes"
     ],
