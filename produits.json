@@ -826,7 +826,7 @@
     ],
     "ordre": 0,
     "created_at": "2026-05-08T13:02:07.256247",
-    "actif": true,
+    "actif": false,
     "bestseller": false,
     "categories": [
       "bloc-notes"
@@ -12653,7 +12653,7 @@
     ],
     "ordre": 0,
     "created_at": "2026-05-08T12:26:43.024887",
-    "actif": true,
+    "actif": false,
     "bestseller": true,
     "categories": [
       "coffrets",
@@ -19590,7 +19590,7 @@
     ],
     "ordre": 0,
     "created_at": "2026-05-08T12:26:42.662822",
-    "actif": true,
+    "actif": false,
     "bestseller": true,
     "categories": [
       "coffrets"
@@ -19710,7 +19710,7 @@
     "ordre": 0,
     "created_at": "2026-12-13T15:13:26.959041",
     "actif": true,
-    "bestseller": false,
+    "bestseller": true,
     "categories": [
       "coffrets",
       "bloc-notes",
@@ -26692,7 +26692,7 @@
     ],
     "ordre": 0,
     "created_at": "2026-12-13T15:13:26.738856",
-    "actif": true,
+    "actif": false,
     "bestseller": false,
     "categories": [
       "coffrets",
